@@ -1,0 +1,5 @@
+# Test nested
+
+[[FAQ]]
+
+[[../FAQ]]
