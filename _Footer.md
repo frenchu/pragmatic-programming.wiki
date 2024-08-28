@@ -1,1 +1,1 @@
-(c) 2010-2024 Paweł Weselak pragmatyczne programowanie
+##### (c) 2010-2024 Paweł Weselak pragmatyczne programowanie
