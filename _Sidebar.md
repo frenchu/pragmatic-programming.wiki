@@ -1,3 +1,4 @@
 - [[Home]]
+- [[Help]]
 - [[Blog]]
 - [[FAQ]]
